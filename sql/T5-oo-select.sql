@@ -1,7 +1,6 @@
 /*****PLEASE ENTER YOUR DETAILS BELOW*****/
 --T5-oo-select.sql
 
---Student ID: 36360856
 --Student Name: Nanda Kishor Sajeev
 
 

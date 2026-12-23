@@ -1,7 +1,6 @@
 --****PLEASE ENTER YOUR DETAILS BELOW****
 --T4-oo-mods.sql
 
---Student ID: 36360856
 --Student Name: Nanda Kishor Sajeev
 
 

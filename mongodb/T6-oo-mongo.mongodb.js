@@ -1,7 +1,6 @@
 // *****PLEASE ENTER YOUR DETAILS BELOW*****
 // T6-oo-mongo.mongodb.js
 
-// Student ID: 36360856
 // Student Name: Nanda Kishor Sajeev
 // ====================================================================================
 // DO NOT modify or relocate any of the comments below (items marked with //)

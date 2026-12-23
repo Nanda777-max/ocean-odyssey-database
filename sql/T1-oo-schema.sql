@@ -1,7 +1,6 @@
 /*****PLEASE ENTER YOUR DETAILS BELOW*****/
 --T1-oo-schema.sql
 
---Student ID: 36360856
 --Student Name: Nanda Kishor Sajeev
 
 /* drop table statements - do not remove*/

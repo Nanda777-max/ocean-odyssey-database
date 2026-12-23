@@ -1,7 +1,6 @@
 /*****PLEASE ENTER YOUR DETAILS BELOW*****/
 --T2-oo-insert.sql
 
---Student ID: 36360856
 --Student Name: Nanda Kishor Sajeev
 
 /* GenAI Acknowledgement and Prompts:   The sample data below was generated with assistance from ChatGPT
